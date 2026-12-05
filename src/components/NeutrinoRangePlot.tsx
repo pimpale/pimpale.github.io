@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { SPECTRUM_E0, SPECTRUM_DE, U235_DNDE } from '../utils/u235Spectrum';
-import { palette } from '../styles/palette';
+import { palette } from '../fai/palette';
 
 /**
  * Detection rate vs. range for the neutrino detector concepts discussed in the

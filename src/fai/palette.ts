@@ -1,5 +1,5 @@
-// FAI-mapped stand-in for ../styles/palette. The article widgets draw on a
-// Cod Gray chart panel (the FAI screen-chart treatment), so the gruvbox
+// FAI palette for the neutrino-submarines widgets, keyed like
+// ../styles/palette. The widgets draw on a Cod Gray chart panel (the FAI screen-chart treatment), so the gruvbox
 // "dark" roles map onto Cod Gray steps and FAI program hues.
 import type { PaletteKey } from '../styles/palette';
 

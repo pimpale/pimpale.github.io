@@ -1,4 +1,4 @@
-import { mountMdxArticle } from '../components/MdxArticle';
+import { mountFaiArticle } from '../fai/FaiArticle';
 import Content from './NeutrinoSubmarines.mdx';
 
-mountMdxArticle(Content);
+mountFaiArticle(Content, 'main');

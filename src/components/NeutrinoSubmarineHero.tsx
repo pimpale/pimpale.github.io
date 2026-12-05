@@ -4,7 +4,7 @@ import { mat4, quat, vec3 } from 'gl-matrix';
 import { createShader, createProgram } from '../utils/webgl';
 import { TrackballCamera } from '../utils/camera';
 import { VisibilityChecker } from '../utils/visibility';
-import { palette } from '../styles/palette';
+import { palette } from '../fai/palette';
 
 import subWireUrl from '../assets/neutrino_submarines/sub_wire.bin?url';
 import subWireMeta from '../assets/neutrino_submarines/sub_wire.json';

@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { palette } from '../styles/palette';
+import { palette } from '../fai/palette';
 
 /**
  * Schematic of why the superradiant spin-flip enhancement only survives in a
