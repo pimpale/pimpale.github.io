@@ -1,0 +1,1 @@
+import{t as e}from"./Layout-Cd8f3Brr.js";import{r as t}from"./katex.min-BwAd28up.js";import{n}from"./client-DyL1ZotQ.js";var r=n(),i=n=>(0,r.jsx)(e,{children:(0,r.jsx)(`div`,{className:`container-xxl mt-5`,style:n.style,children:(0,r.jsx)(t,{prefix:`source-`,children:n.children})})});export{i as t};
